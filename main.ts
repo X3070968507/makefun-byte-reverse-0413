@@ -1,7 +1,1 @@
-const fs = require('fs');
-const input = fs.readFileSync(0, 'utf8');
-const output = input
-  .split('\n')
-  .map((line: string) => [...line].reverse().join(''))
-  .join('\n');
-process.stdout.write(output);
+f=require('fs');f.writeSync(1,(f.readFileSync(0)+'').split('\n').map(s=>[...s].reverse().join('')).join('\n'))
